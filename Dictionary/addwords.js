@@ -49,7 +49,7 @@ form.addEventListener("submit", async function(event) { // create a functon on e
             }
 
                 console.log("Wort gespeichert!");
-                message.textContent = "Das Wort erfolgreich im Database gespeichert!"
+                message.textContent = "Das Wort wurde erfolgreich im Database gespeichert!"
                 form.reset(); //reset input at form
         }   catch (error) {
                 console.error("Could not connect to the Worker:", error);
