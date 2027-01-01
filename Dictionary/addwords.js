@@ -2,17 +2,6 @@ const form = document.getElementById("Wörterbuch")
 const message = document.getElementById("message")
 const API_URL = "https://andu-lexicon-api.andrei-penisoara.workers.dev/words"; // connect API Worker
 
-async function loadWords() {
-    const response = await fetch(API_URL);
-
-    const words = await response.json();
-
-    console.log(words);
-}
-
-loadWords();
-
-
 form.addEventListener("submit", async function(event) { // create a functon on event
     event.preventDefault(); // stop the browser from reloading so js can perform its function
 
